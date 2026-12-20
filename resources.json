@@ -1,0 +1,18 @@
+[
+  {
+    "name": "fastapi.tiangolo.com",
+    "url": "https://fastapi.tiangolo.com/"
+  },
+  {
+    "name": "docs.pydantic.dev",
+    "url": "https://docs.pydantic.dev/"
+  },
+  {
+    "name": "www.starlette.io",
+    "url": "https://www.starlette.io/"
+  },
+  {
+    "name": "www.python-httpx.org",
+    "url": "https://www.python-httpx.org/"
+  }
+]
